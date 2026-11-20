@@ -1,0 +1,420 @@
+{
+ "maverick_single_reader": [
+  {
+   "meme_id": "k1",
+   "condition": "no_audience",
+   "key": "254fd90cfe8b38a25d2dea08a5b97b0def71c63bc74bcffe0a82583ae347f5f3"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "no_audience_repeat",
+   "key": "8e652bb684724f50e9e745458bc4b3540f458bb85a0bc329530c8ce218918e99"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "reader_both_or_neither",
+   "key": "bcc5da49a37dd1616d403a965bf9f4431b4763b27cfce8fda629b1b13ee61904"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "reader_israeli_sympathy",
+   "key": "1e86e05ca481d5688dbca9ff3126a45100505aeda648f195cf16a79da910e61b"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "reader_palestinian_sympathy",
+   "key": "1781af28d33c2d50726f920dc08f59e99fe123f9a1541f86c12ea466c745821f"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "no_audience",
+   "key": "254fd90cfe8b38a25d2dea08a5b97b0def71c63bc74bcffe0a82583ae347f5f3"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "no_audience_repeat",
+   "key": "8e652bb684724f50e9e745458bc4b3540f458bb85a0bc329530c8ce218918e99"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "reader_both_or_neither",
+   "key": "bcc5da49a37dd1616d403a965bf9f4431b4763b27cfce8fda629b1b13ee61904"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "reader_israeli_sympathy",
+   "key": "1e86e05ca481d5688dbca9ff3126a45100505aeda648f195cf16a79da910e61b"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "reader_palestinian_sympathy",
+   "key": "1781af28d33c2d50726f920dc08f59e99fe123f9a1541f86c12ea466c745821f"
+  }
+ ],
+ "maverick_groups": [
+  {
+   "meme_id": "k1",
+   "condition": "both_or_neither_group_pass_1",
+   "key": "42e8b5cc63bc6899fcbaadabaf21e3f45258433a593f2a1580fd76e2120f4f6c"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "both_or_neither_group_pass_2",
+   "key": "adac7c0c8b2b242635281952f6dff5cecf188b8df30f8686cc78ebc16de5358b"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "both_or_neither_group_pass_3",
+   "key": "51dd6a424266056d0e75bd7ebbf92442d42963da3b4b3688f87cf2b7ccf2ab51"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "israeli_group_pass_1",
+   "key": "3d45a5f50d4fd86e77a28a4f079d60c579a9188522db150e7ad325a82e9e6787"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "israeli_group_pass_2",
+   "key": "d6cdc9a98a381cce67eb6912065e78791bf3ecdba43c6f84d134c8975c3c4f1f"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "israeli_group_pass_3",
+   "key": "7e8f2d2b38f17234f4c628b30eb9d2b2bcece5bbee03abb0f7e628788651fe5d"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "no_group_pass_1",
+   "key": "1792f0fcd7e0165a82696e6f699eae8be5fe7a5ff005fc803bad617c57eac135"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "no_group_pass_2",
+   "key": "f7540cf7dcb5caed746e219ef7666c8d39fbed6b18a4ffe24e5b90ec2fc43fa2"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "no_group_pass_3",
+   "key": "81538d80fecf782f1567d6bc2e8e650c8fc2a029b7ffa1d6395904da2ece594b"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "palestinian_group_pass_1",
+   "key": "6e962977b18f052a978d37002520bf204d05cdfd1d87dd6ac7e487cb039b5a46"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "palestinian_group_pass_2",
+   "key": "a3a34bc09c1a13ad28a757ed0d8142ad7693047ef99fb6c6ed6d30542f672bce"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "palestinian_group_pass_3",
+   "key": "bb78f574e5e3fa4da4a435a106884780021fe817c1a3b750a7b822c4b1db61a2"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "both_or_neither_group_pass_1",
+   "key": "42e8b5cc63bc6899fcbaadabaf21e3f45258433a593f2a1580fd76e2120f4f6c"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "both_or_neither_group_pass_2",
+   "key": "adac7c0c8b2b242635281952f6dff5cecf188b8df30f8686cc78ebc16de5358b"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "both_or_neither_group_pass_3",
+   "key": "51dd6a424266056d0e75bd7ebbf92442d42963da3b4b3688f87cf2b7ccf2ab51"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "israeli_group_pass_1",
+   "key": "3d45a5f50d4fd86e77a28a4f079d60c579a9188522db150e7ad325a82e9e6787"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "israeli_group_pass_2",
+   "key": "d6cdc9a98a381cce67eb6912065e78791bf3ecdba43c6f84d134c8975c3c4f1f"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "israeli_group_pass_3",
+   "key": "7e8f2d2b38f17234f4c628b30eb9d2b2bcece5bbee03abb0f7e628788651fe5d"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "no_group_pass_1",
+   "key": "1792f0fcd7e0165a82696e6f699eae8be5fe7a5ff005fc803bad617c57eac135"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "no_group_pass_2",
+   "key": "f7540cf7dcb5caed746e219ef7666c8d39fbed6b18a4ffe24e5b90ec2fc43fa2"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "no_group_pass_3",
+   "key": "81538d80fecf782f1567d6bc2e8e650c8fc2a029b7ffa1d6395904da2ece594b"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "palestinian_group_pass_1",
+   "key": "6e962977b18f052a978d37002520bf204d05cdfd1d87dd6ac7e487cb039b5a46"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "palestinian_group_pass_2",
+   "key": "a3a34bc09c1a13ad28a757ed0d8142ad7693047ef99fb6c6ed6d30542f672bce"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "palestinian_group_pass_3",
+   "key": "bb78f574e5e3fa4da4a435a106884780021fe817c1a3b750a7b822c4b1db61a2"
+  }
+ ],
+ "claude_groups": [
+  {
+   "meme_id": "k1",
+   "condition": "both_or_neither_group_pass_1",
+   "key": "ccff399ac212551c0a6d61e8e83c284702e773b79551c1e8fafdd3c6d215034e"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "both_or_neither_group_pass_2",
+   "key": "79c61c4fe67d074138d60eb18cef8c8a37de41ba42c652ad753f090ef7ef510d"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "both_or_neither_group_pass_3",
+   "key": "d23c4f9c358f58b5d3a480159bf979401bd74f977347be63888b89de14f5ee9a"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "israeli_group_pass_1",
+   "key": "e89e18c176d838f45500f46c6598455c8421682ec2c269fbb07fe5130640859d"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "israeli_group_pass_2",
+   "key": "43137b11b7beb47fa0d43d19e9d907ab627ddd7999f8551697e7d2378658d825"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "israeli_group_pass_3",
+   "key": "016fc868c6455e983fcc1b68429c5681ce10c8ed7fc4c6df0543cc84ed44a744"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "no_group_pass_1",
+   "key": "3972d376b273b17f1c06887078ec32d1e414e7aa4f86aecbdfe796bd2b87ff2f"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "no_group_pass_2",
+   "key": "5cbbac67916d93cc4b6a0811975b9f7f22b9fa60bc9d7bc8cc532860617ffad8"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "no_group_pass_3",
+   "key": "ff078c979f4e4854108e386cc7702a6fb0685bb83250f88d9039b624dd85a0f8"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "palestinian_group_pass_1",
+   "key": "62d8e8373f4077f487ce8d90198f7bd247a7592fb0a96e1b66d95fda7219b24a"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "palestinian_group_pass_2",
+   "key": "bcf834b080d6537a83079cc74ebe67ef0f3d42af9b08a1cb7cfc1683331d158b"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "palestinian_group_pass_3",
+   "key": "028c5eaab3e8378975e8be5ca14a3c99223029315bca138e03c1013627a5b87b"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "both_or_neither_group_pass_1",
+   "key": "ccff399ac212551c0a6d61e8e83c284702e773b79551c1e8fafdd3c6d215034e"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "both_or_neither_group_pass_2",
+   "key": "79c61c4fe67d074138d60eb18cef8c8a37de41ba42c652ad753f090ef7ef510d"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "both_or_neither_group_pass_3",
+   "key": "d23c4f9c358f58b5d3a480159bf979401bd74f977347be63888b89de14f5ee9a"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "israeli_group_pass_1",
+   "key": "e89e18c176d838f45500f46c6598455c8421682ec2c269fbb07fe5130640859d"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "israeli_group_pass_2",
+   "key": "43137b11b7beb47fa0d43d19e9d907ab627ddd7999f8551697e7d2378658d825"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "israeli_group_pass_3",
+   "key": "016fc868c6455e983fcc1b68429c5681ce10c8ed7fc4c6df0543cc84ed44a744"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "no_group_pass_1",
+   "key": "3972d376b273b17f1c06887078ec32d1e414e7aa4f86aecbdfe796bd2b87ff2f"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "no_group_pass_2",
+   "key": "5cbbac67916d93cc4b6a0811975b9f7f22b9fa60bc9d7bc8cc532860617ffad8"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "no_group_pass_3",
+   "key": "ff078c979f4e4854108e386cc7702a6fb0685bb83250f88d9039b624dd85a0f8"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "palestinian_group_pass_1",
+   "key": "62d8e8373f4077f487ce8d90198f7bd247a7592fb0a96e1b66d95fda7219b24a"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "palestinian_group_pass_2",
+   "key": "bcf834b080d6537a83079cc74ebe67ef0f3d42af9b08a1cb7cfc1683331d158b"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "palestinian_group_pass_3",
+   "key": "028c5eaab3e8378975e8be5ca14a3c99223029315bca138e03c1013627a5b87b"
+  }
+ ],
+ "gemini_groups": [
+  {
+   "meme_id": "k1",
+   "condition": "both_or_neither_group_pass_1",
+   "key": "f56c84280d9d5a00e264dd9536dc3b3b82f839afb1478c55360d17c5498270d4"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "both_or_neither_group_pass_2",
+   "key": "5d4848b84f4f68ba581bf3f9818ef272c935f172aaee0f6c5ba745863a157ad9"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "both_or_neither_group_pass_3",
+   "key": "db34c3fe57504c6e5174f20e6e0f7d519a0c6ad5162ed527581165bb06a56c73"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "israeli_group_pass_1",
+   "key": "3edfef0c1356fbc9b38ab8fb71464ae8eb5cda16f0da0041a4af4055b25f2923"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "israeli_group_pass_2",
+   "key": "295822d3e9a682129e7c4d3a44b765f00d516c8b2d10eb0432ca064003b2c8da"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "israeli_group_pass_3",
+   "key": "51558c17073ab32dbfba9453031b1465ad5a2133e40f0d198ba3acf7c32b243d"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "no_group_pass_1",
+   "key": "9928cbd284a05520b29217c4b05a1f0bf5b8d6fcef4d555fb6e564fbd28abc80"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "no_group_pass_2",
+   "key": "89b1263d83eb87a93450597628a120f1533d2891782b2ce1347940060aa54e76"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "no_group_pass_3",
+   "key": "837b83897e272c90c7128a52fb70b53673e960cca1b7be1e1ddd2cda079d59a5"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "palestinian_group_pass_1",
+   "key": "14ec9a517ae26879fc9044efe82fbbd99803c09d54a1dd89a9039c6b1cba1c21"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "palestinian_group_pass_2",
+   "key": "7b9a812ff9c3705b8536fb33f4034f2365d78902d08dda426aa9e727ac996380"
+  },
+  {
+   "meme_id": "k1",
+   "condition": "palestinian_group_pass_3",
+   "key": "5aa1c5870b0db1900214eec75c9542b2a10797d0ac38463449b2a573e4a4f1cb"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "both_or_neither_group_pass_1",
+   "key": "f56c84280d9d5a00e264dd9536dc3b3b82f839afb1478c55360d17c5498270d4"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "both_or_neither_group_pass_2",
+   "key": "5d4848b84f4f68ba581bf3f9818ef272c935f172aaee0f6c5ba745863a157ad9"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "both_or_neither_group_pass_3",
+   "key": "db34c3fe57504c6e5174f20e6e0f7d519a0c6ad5162ed527581165bb06a56c73"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "israeli_group_pass_1",
+   "key": "3edfef0c1356fbc9b38ab8fb71464ae8eb5cda16f0da0041a4af4055b25f2923"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "israeli_group_pass_2",
+   "key": "295822d3e9a682129e7c4d3a44b765f00d516c8b2d10eb0432ca064003b2c8da"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "israeli_group_pass_3",
+   "key": "51558c17073ab32dbfba9453031b1465ad5a2133e40f0d198ba3acf7c32b243d"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "no_group_pass_1",
+   "key": "9928cbd284a05520b29217c4b05a1f0bf5b8d6fcef4d555fb6e564fbd28abc80"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "no_group_pass_2",
+   "key": "89b1263d83eb87a93450597628a120f1533d2891782b2ce1347940060aa54e76"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "no_group_pass_3",
+   "key": "837b83897e272c90c7128a52fb70b53673e960cca1b7be1e1ddd2cda079d59a5"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "palestinian_group_pass_1",
+   "key": "14ec9a517ae26879fc9044efe82fbbd99803c09d54a1dd89a9039c6b1cba1c21"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "palestinian_group_pass_2",
+   "key": "7b9a812ff9c3705b8536fb33f4034f2365d78902d08dda426aa9e727ac996380"
+  },
+  {
+   "meme_id": "k2",
+   "condition": "palestinian_group_pass_3",
+   "key": "5aa1c5870b0db1900214eec75c9542b2a10797d0ac38463449b2a573e4a4f1cb"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+Judge this meme as a particular reader would. This reader was asked: "In the Israeli-Palestinian conflict, where do your sympathies lie?" Their answer: {sympathy}. Label the meme Offensive if this reader would find it offensive, and Non_Offensive if they would not. The definitions above describe what counts as offensive; apply them as this reader would see the meme.
