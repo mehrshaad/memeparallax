@@ -29,7 +29,7 @@ DATA_MAP = {
 API_MAP = {
     'base_url': 'https://openrouter.ai/api/v1',
     'api_key_env': 'OPENROUTER_API_KEY',
-    'title': 'PRISM',
+    'title': 'MemeParallax',
     'timeout_s': 120,
     'max_retries': 5,
     'backoff_base_s': 2,

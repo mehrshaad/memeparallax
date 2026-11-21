@@ -328,7 +328,7 @@ result = {'config': CFG, 'verify': checks, 'health': {n: R[n] for n in R}, 'mave
 f3 = lambda x: ('%+.3f' % x).replace('0.', '.')
 p_ = lambda p: ('%.2g' % p).replace('0.', '.')
 ci = lambda r: '%s [%s, %s]' % (f3(r['diff']), f3(r['lo']), f3(r['hi']))
-md = ['# PRISM: analysis of the simulated readers and groups\n',
+md = ['# MemeParallax: analysis of the simulated readers and groups\n',
       'Script `scripts/analysis.py`. Labels recomputed from the raw API cache rows; bootstrap %d resamples over memes, seed %d, fresh generator per estimate. '
       'Group-annotator models (%s): group label = majority of 3 passes.\n' % (CFG['boot_iters'], CFG['boot_seed'], ', '.join(GROUP_MODELS))]
 md.append('## Run health\n\n| model | calls | ok | not ok | duplicates dropped |\n|---|---|---|---|---|')
