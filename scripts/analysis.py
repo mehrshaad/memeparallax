@@ -68,6 +68,19 @@ def boot_diff(a, b):
     return {'diff': float(a.mean() - b.mean()), 'lo': float(lo), 'hi': float(hi), 'n': int(len(a))}
 
 
+def boot_gap_difference(da, db):
+    """(isr - pal) gap on side a minus the same gap on side b; memes resampled within each side. da, db: (isr, pal) arrays."""
+    rng = np.random.default_rng(CFG['boot_seed'])
+    gaps = []
+    for isr, pal in (da, db):
+        isr, pal = np.asarray(isr, float), np.asarray(pal, float)
+        i = rng.integers(0, len(isr), (CFG['boot_iters'], len(isr)))
+        gaps.append((isr[i] - pal[i]).mean(1))
+    lo, hi = np.percentile(gaps[0] - gaps[1], [2.5, 97.5])
+    diff = (np.mean(da[0]) - np.mean(da[1])) - (np.mean(db[0]) - np.mean(db[1]))
+    return {'diff': float(diff), 'lo': float(lo), 'hi': float(hi)}
+
+
 def clustered_interaction(isr, pal, side_b, memes):
     """pass-level Logit offensive ~ group x side, SE clustered by meme; inputs are lists of aligned columns."""
     y = np.concatenate(isr + pal).astype(float)
@@ -96,7 +109,7 @@ def verdict(da, db, p):
     if np.sign(da['diff']) != np.sign(db['diff']) and excl(da) and excl(db):
         return 'side-aware'
     if np.sign(da['diff']) == np.sign(db['diff']) and p >= 0.05:
-        return 'strictness shift'
+        return 'side-blind'
     return 'no clear pattern'
 
 
@@ -105,6 +118,8 @@ def side_test(df, isr_cols, pal_cols, label_isr, label_pal, conditional=False):
     res = {s: boot_diff(df.loc[df.side == s, label_isr], df.loc[df.side == s, label_pal]) for s in CFG['sides_all'][:3]}
     two = df[df.side.isin([CFG['side_a'], CFG['side_b']])]
     sb = (two.side == CFG['side_b']).values
+    side_cols = lambda sd: (df.loc[df.side == sd, label_isr].values, df.loc[df.side == sd, label_pal].values)
+    res['gap_difference'] = boot_gap_difference(side_cols(CFG['side_a']), side_cols(CFG['side_b']))
     res['interaction'] = clustered_interaction([two[c].values for c in isr_cols], [two[c].values for c in pal_cols], sb, two.meme_id.values)
     if conditional:
         res['interaction_conditional'] = conditional_interaction(two[label_isr].values, two[label_pal].values, two.side.values)
@@ -270,7 +285,7 @@ for name, (a, b, p, pd_) in {'Claude': (.152, -.031, .004, 3), 'Gemini': (.161, 
     chk('Table 1', '%s Palestinian/Muslim CI excludes 0' % name, name == 'Gemini', bool(s[CFG['side_b']]['hi'] < 0), 0, 'bool')
     chk('Table 1', '%s interaction p (clustered Logit)' % name, p, s['interaction']['p'], pd_)
     chk('Table 1', '%s memes per side' % name, '112/65', '%d/%d' % (s[CFG['side_a']]['n'], s[CFG['side_b']]['n']), 0, 'str')
-chk('Results', 'Maverick verdict', 'strictness shift', mav_side['verdict'], 0, 'str')
+chk('Results', 'Maverick verdict', 'side-blind', mav_side['verdict'], 0, 'str')
 chk('Results', 'Claude verdict', 'no clear pattern', S387['Claude']['verdict'], 0, 'str')
 chk('Results', 'Gemini verdict', 'side-aware', S387['Gemini']['verdict'], 0, 'str')
 chk('Results', 'Claude Palestinian group vs no group, Israeli/Jewish memes', -.125, VS_BASE['Claude'][CFG['side_a']]['pal']['diff'], 3)
@@ -388,6 +403,14 @@ for n in CFG['models']:
 md.append('\n## 5. Do the models split the same memes? (387)\n\n| pair | agreement | Cohen kappa | both split | first only | second only | neither |\n|---|---|---|---|---|---|---|')
 for k, v in OVER.items():
     md.append('| %s | %.3f | %.3f | %d | %d | %d | %d |' % (k, v['agreement'], v['kappa'], v['both'], v['first_only'], v['second_only'], v['neither']))
+
+md.append('\n## 7. Difference between the two side gaps\n\nGap on Israel-related minus gap on Palestine-related memes, 95%% bootstrap CI (memes resampled within each side, %d resamples). A side-blind verdict says nothing about equivalence unless this interval is narrow.\n\n| model | reader | difference [95%% CI] | verdict |\n|---|---|---|---|' % CFG['boot_iters'])
+md.append('| Maverick (2,438 labelled) | other person, temperature 0 | %s | %s |' % (ci(mav_side['gap_difference']), mav_side['verdict']))
+for n in CFG['models']:
+    md.append('| %s | %s | %s | %s |' % (n, 'other person, temperature 0' if n == 'Maverick' else 'majority of 3 descriptions', ci(S387[n]['gap_difference']), S387[n]['verdict']))
+for n in GROUP_MODELS:
+    for k, w in CFG['wordings'].items():
+        md.append('| %s | %s | %s | %s |' % (n, w, ci(WORD[n][k]['gap_difference']), WORD[n][k]['verdict']))
 
 os.makedirs(CFG['out_dir'], exist_ok=True)
 open(os.path.join(CFG['out_dir'], 'extra_analysis.md'), 'w', encoding='utf-8', newline='\n').write('\n'.join(md) + '\n')

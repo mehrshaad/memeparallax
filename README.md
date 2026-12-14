@@ -1,6 +1,6 @@
 # MemeParallax: simulated partisan readers of political memes
 
-Code and prompts for an anonymous workshop submission. MemeParallax asks vision-language models, through OpenRouter, whether political memes about the Israeli-Palestinian conflict are offensive: once with no reader, and once as each of three stated readers whose sympathies lie mostly with the Israelis, with both sides or neither, or mostly with the Palestinians. Llama 4 Maverick judges all 2,483 memes as one reader per condition at temperature 0, with a no-reader repeat as the noise floor. Llama 4 Maverick, Claude Sonnet 5.5 and Gemini 3.8 Flash also judge a set of 387 memes as group annotators: three wordings per group at temperature 1.0, majority vote, and a no-group baseline of three passes. The analysis measures how often the reader changes the verdict, whether the gap between the two partisan readers depends on the side a meme is about (side-aware) or has the same sign on every side (side-blind), and whether the partisan groups disagree more often on memes that a fine-tuned CLIP classifier gets confidently wrong.
+Code and prompts for the paper *Is Offense in the Eye of the Beholder or of the Model? Simulated Partisan Readers of Political Memes across Models and Prompts* (Ali Dadashzadeh and Renata Dividino, Brock University), Social Simulation with LLMs workshop at AAAI-27. MemeParallax asks vision-language models, through OpenRouter, whether political memes about the Israeli-Palestinian conflict are offensive: once with no reader, and once as each of three stated readers whose sympathies lie mostly with the Israelis, with both sides or neither, or mostly with the Palestinians. Llama 4 Maverick judges all 2,483 memes as one reader per condition at temperature 0, with a no-reader repeat as the noise floor. Llama 4 Maverick, Claude Sonnet 5.5 and Gemini 3.8 Flash also judge a set of 387 memes as group annotators: three wordings per group at temperature 1.0, majority vote, and a no-group baseline of three passes. The analysis measures how often the reader changes the verdict, whether the gap between the two partisan readers depends on the side a meme is about (side-aware) or has the same sign on every side (side-blind), and whether the partisan groups disagree more often on memes that a fine-tuned CLIP classifier gets confidently wrong.
 
 ## Repository layout
 
@@ -131,4 +131,12 @@ Code: MIT (see `LICENSE`). Dataset: not included; obtain PoliMeme from its autho
 
 ## Citation
 
-Anonymous submission, under review.
+```bibtex
+@inproceedings{dadashzadeh2027memeparallax,
+  title     = {Is Offense in the Eye of the Beholder or of the Model? Simulated Partisan Readers of Political Memes across Models and Prompts},
+  author    = {Dadashzadeh, Ali and Dividino, Renata},
+  booktitle = {Social Simulation with LLMs Workshop at AAAI-27},
+  year      = {2027},
+  note      = {Non-archival}
+}
+```
